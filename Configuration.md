@@ -26,6 +26,7 @@ You can also make the ASCII use [bands of color in the colors array](https://i.i
 All modules require two variables; title and format.
 - `title` dictates the title of the module. If empty, the title and separator will be left out.
 - `format` is the output of the module. Placeholders for this are typically placed in the above comment in the config.
+
 If `format` is missing, it means it's just a single placeholder being placed into the format. You can still override this if you wish.
 
 Some modules may have their own required variables too. If this is the case they will be present and explained in the config comments.
