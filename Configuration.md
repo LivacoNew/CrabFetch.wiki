@@ -27,7 +27,11 @@ All modules require two variables; title and format.
 - `title` dictates the title of the module. If empty, the title and separator will be left out.
 - `format` is the output of the module. Placeholders for this are typically placed in the above comment in the config.
 
-If `format` is missing, it means it's just a single placeholder being placed into the format. You can still override this if you wish.
+If `format` is missing, it means it's just a single placeholder being placed into the format. You can still override this if you wish.  
+You can also place color placeholders in `format`, e.g the default hostname format;
+```toml
+format = "{color-brightmagenta}{username}{color-white}@{color-brightmagenta}{hostname}"
+```
 
 Some modules may have their own required variables too. If this is the case they will be present and explained in the config comments.
 
