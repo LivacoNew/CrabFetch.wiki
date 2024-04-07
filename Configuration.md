@@ -18,4 +18,20 @@ Below that you can also define the "seperator", which separates the modules name
 
 ## ASCII Configuration
 By default the ASCII will get set automatically depending on your distro and if the ASCII is included in CrabFetch. If your distro's ASCII doesn't work, make a issue and I'll add it in.  
-If you want to set your ASCII to something else, you can make the file `.config/CrabFetch/ascii` and place your own ASCII art in there. This will override the ASCII and drop in [whatever you place in](https://i.imgur.com/jmtzSef.png).
+If you want to set your ASCII to something else, you can make the file `.config/CrabFetch/ascii` and place your own ASCII art in there. This will override the ASCII and drop in [whatever you place in](https://i.imgur.com/jmtzSef.png).  
+  
+You can also make the ASCII use [bands of color in the colors array](https://i.imgur.com/yFTF256.png).
+
+## Module Configuration
+All modules require two variables; title and format.
+- `title` dictates the title of the module. If empty, the title and separator will be left out.
+- `format` is the output of the module. Placeholders for this are typically placed in the above comment in the config.
+If `format` is missing, it means it's just a single placeholder being placed into the format. You can still override this if you wish.
+
+Some modules may have their own required variables too. If this is the case they will be present and explained in the config comments.
+
+You can also override some generic arguments per module, including;
+- `title_color`, `title_bold` and `title_italic`
+- `seperator`
+- `decimal_places` (sometimes)
+These will only be used for that one module and no more. Simply place them in with the rest of the module's section.
