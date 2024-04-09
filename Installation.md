@@ -23,7 +23,20 @@ Simply check if the `pciutils` package is installed. Once again check with your 
 
 
 ## Installation
-As this project isn't at all large enough for me to care to package stuff, you can either use the release binaries or build from source. Installation is still manual however, sorry.
+
+### Arch Linux
+I maintain two AUR packages for CrabFetch;
+- https://aur.archlinux.org/packages/crab-fetch
+- https://aur.archlinux.org/packages/crab-fetch-git
+
+For a quick stable installation, run the following;
+```sh
+sudo pacman -S base-devel
+git clone https://aur.archlinux.org/crab-fetch.git
+cd crab-fetch
+makepkg -si
+```
+This will automatically build and install the stable version of CrabFetch.
 
 ### Release Binaries
 The simplest way is to go to the [latest release](https://github.com/LivacoNew/CrabFetch/releases/latest) and download the file for your CPU's architecture.
