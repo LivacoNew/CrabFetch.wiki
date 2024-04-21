@@ -44,6 +44,11 @@ From there, simply move it into something like `/usr/local/bin`.
 ```sh
 cp crabfetch-x86-64 /usr/local/bin/crabfetch
 ```
+**Be aware that this means your package manager will not be aware of CrabFetch.**  
+To uninstall, simply re-delete the binary from the directory;
+```sh
+rm /usr/local/bin/crabfetch
+```
 
 ### Building from Source.
 Only recommended if your either a security nerd or are a developer and want to change things around.  
