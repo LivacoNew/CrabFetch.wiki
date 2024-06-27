@@ -39,4 +39,5 @@ You can also override some generic arguments per module, including;
 - `title_color`, `title_bold` and `title_italic`
 - `seperator`
 - `decimal_places` (sometimes)
+
 These will only be used for that one module and no more. Simply place them in with the rest of the module's section.
