@@ -5,3 +5,4 @@
 ## Modules
 - [Space](https://github.com/LivacoNew/CrabFetch/wiki/Space-Module) 
 - [Underline](https://github.com/LivacoNew/CrabFetch/wiki/Underline-Module)
+- [CPU](https://github.com/LivacoNew/CrabFetch/wiki/CPU-Module)
