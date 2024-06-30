@@ -9,7 +9,7 @@ underline:{length}
 Replace `{length}` with the length of the underline you wish.
 
 ### Configuration
-- `underline_character` Allows you to set the character it repeats to make the underline.
+- `underline_character` -> Allows you to set the character it repeats to make the underline. Default: `―`
 
 ### Example
 ```
