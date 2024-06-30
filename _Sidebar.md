@@ -1,3 +1,3 @@
-[Installation](https://github.com/LivacoNew/CrabFetch/wiki/Installation)  
-[Compatability List](https://github.com/LivacoNew/CrabFetch/wiki/Compatability-List)  
-[Configuration](https://github.com/LivacoNew/CrabFetch/wiki/Configuration)
+- [Installation](https://github.com/LivacoNew/CrabFetch/wiki/Installation)  
+- [Compatability List](https://github.com/LivacoNew/CrabFetch/wiki/Compatability-List)  
+- [Configuration](https://github.com/LivacoNew/CrabFetch/wiki/Configuration)
