@@ -24,6 +24,7 @@ Insert into the `modules` array.
 
 ##### Default Configuration
 ```
+[cpu]
 title = "CPU"
 format = "{name} ({core_count}c {thread_count}t) @ {max_clock_ghz} GHz"
 ```
@@ -35,6 +36,7 @@ modules = [
     "cpu"
 ]
 
+[cpu]
 title = "Processor"
 format = "{name}"
 ```
