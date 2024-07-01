@@ -7,3 +7,4 @@
 - [Underline](https://github.com/LivacoNew/CrabFetch/wiki/Underline-Module)
 - [Hostname](https://github.com/LivacoNew/CrabFetch/wiki/Hostname-Module)
 - [CPU](https://github.com/LivacoNew/CrabFetch/wiki/CPU-Module)
+- [GPU](https://github.com/LivacoNew/CrabFetch/wiki/GPU-Module)
