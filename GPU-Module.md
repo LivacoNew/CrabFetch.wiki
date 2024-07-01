@@ -14,10 +14,22 @@ Insert into the `modules` array.
 - `use_ibis` -> (Optional/Bool) Override whether to display in 'ibibytes instead of 'gabytes.
 - `format` -> (String) The format used to display the module. Check below to see available placeholders.
 
-##### `method` and `cache`
-TODO
+##### Method & Cache Explanation
+Getting accurate GPU information in Linux can be a bit of a pain in the butt. To give you the choice between accuracy vs speed, CrabFetch provides two methods to getting GPU information; `pcisysfile` and `glxinfo`.
 
-##### `format` placeholders;
+`pcisysfile` scans your computer's PCI bus and uses whatever data that has about your GPU. This can be fast but also kind of inaccurate, as it only provides ID's and some vendor's aren't very good at defining those.  
+`glxinfo` is a 3rd party command that directly speaks to your GPU using OpenGL and provides you whatever information it provides. This provides a much more accurate reading, but the problem is that it's really slow.
+
+Here's a benchmark comparing the two, without caching;  
+![image](https://github.com/LivacoNew/CrabFetch/assets/51921257/bdaceb8d-536c-4101-8a28-a6b3bd59c061)
+
+To help you decide;  
+- **If you want un-cached speed or are benchmarking with other fetchers**; use `pcisysfile` without caching.
+- **If you want un-cached accuracy and don't mind it being a bit slow**; use `glxinfo` without caching. 
+- **If you want accuracy with speed and don't mind cheating a little**; use `glxinfo` with caching.
+
+
+##### Format placeholders;
 - `{vendor}` -> The name of the GPU's vendor, e.g AMD or Intel.
 - `{model}` -> The name of the GPU's model, e.g Radeon RX 7700.
 - `{vram}` -> The amount of virtual memory the GPU has.
