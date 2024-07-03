@@ -9,3 +9,4 @@
 - [CPU](https://github.com/LivacoNew/CrabFetch/wiki/CPU-Module)
 - [GPU](https://github.com/LivacoNew/CrabFetch/wiki/GPU-Module)
 - [Memory](https://github.com/LivacoNew/CrabFetch/wiki/Memory-Module)
+- [Swap](https://github.com/LivacoNew/CrabFetch/wiki/Swap-Module)
