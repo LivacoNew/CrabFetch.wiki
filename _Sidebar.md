@@ -8,3 +8,4 @@
 - [Hostname](https://github.com/LivacoNew/CrabFetch/wiki/Hostname-Module)
 - [CPU](https://github.com/LivacoNew/CrabFetch/wiki/CPU-Module)
 - [GPU](https://github.com/LivacoNew/CrabFetch/wiki/GPU-Module)
+- [Memory](https://github.com/LivacoNew/CrabFetch/wiki/Memory-Module)
