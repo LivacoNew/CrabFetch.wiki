@@ -12,3 +12,4 @@
 - [Swap](https://github.com/LivacoNew/CrabFetch/wiki/Swap-Module)
 - [Mounts](https://github.com/LivacoNew/CrabFetch/wiki/Mounts-Module)
 - [Host](https://github.com/LivacoNew/CrabFetch/wiki/Host-Module)
+- [Displays](https://github.com/LivacoNew/CrabFetch/wiki/Display-Module)
