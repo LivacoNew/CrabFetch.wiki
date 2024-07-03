@@ -4,12 +4,12 @@ The `hostname` module displays your computer's hostname as well as the currently
 Insert into the `modules` array.
 
 ### Configuration
+- `format` -> (String) The format used to display the module. Check below to see available placeholders.
 - `title` -> (Optional/String) The module title, technically required but set by default to be empty.
 - `title_color` -> (Optional/String) Override the title color to be used.
 - `title_bold` -> (Optional/Bool) Make the title bold.
 - `title_italic` -> (Optional/Bool) Make the title italic.
 - `seperator` -> (Optional/Char) Override the separator to be used.
-- `format` -> (String) The format used to display the module. Check below to see available placeholders.
 
 ##### `format` placeholders;
 - `{hostname}` -> The hostname of the computer.
