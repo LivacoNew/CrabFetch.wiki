@@ -7,12 +7,12 @@ Insert into the `modules` array.
 - `method` -> (String) The method used to find GPU info, see below for more details. 
 - `cache` -> (Bool) Whether to cache the information, only recommended for if your using the `glxinfo` method. See below for more details. 
 - `title` -> (String) The module title. 
+- `format` -> (String) The format used to display the module. Check below to see available placeholders.
 - `title_color` -> (Optional/String) Override the title color to be used.
 - `title_bold` -> (Optional/Bool) Make the title bold.
 - `title_italic` -> (Optional/Bool) Make the title italic.
 - `seperator` -> (Optional/Char) Override the separator to be used.
 - `use_ibis` -> (Optional/Bool) Override whether to display in 'ibibytes instead of 'gabytes.
-- `format` -> (String) The format used to display the module. Check below to see available placeholders.
 
 ##### Method & Cache Explanation
 Getting accurate GPU information in Linux can be a bit of a pain in the butt. To give you the choice between accuracy vs speed, CrabFetch provides two methods to getting GPU information; `pcisysfile` and `glxinfo`.
