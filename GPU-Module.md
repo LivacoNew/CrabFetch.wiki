@@ -1,4 +1,4 @@
-The `gpu` module displays information such as your GPU's name, vendor and memory. 
+The `gpu` module displays information such as your GPU's name, vendor and memory. It creates a new line for each individual GPU.
 
 ### Using
 Insert into the `modules` array.
