@@ -13,3 +13,4 @@
 - [Mounts](https://github.com/LivacoNew/CrabFetch/wiki/Mounts-Module)
 - [Host](https://github.com/LivacoNew/CrabFetch/wiki/Host-Module)
 - [Displays](https://github.com/LivacoNew/CrabFetch/wiki/Display-Module)
+- [OS](https://github.com/LivacoNew/CrabFetch/wiki/OS-Module)
