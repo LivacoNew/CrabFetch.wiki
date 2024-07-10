@@ -23,9 +23,18 @@ You can select from the following colors;
 - Green
 - Yellow
 - Blue
-- Blue
-- Blue
-- Blue
+- Magenta
+- Cyan
+- White
+- BrightBlack
+- BrightRed
+- BrightGreen
+- BrightYellow
+- BrightBlue
+- BrightMagenta
+- BrightCyan
+- BrightWhite
+- Clear
 
 ### ASCII Configuration
 By default the ASCII will get set automatically depending on your distro and if the ASCII is included in CrabFetch. If your distro's ASCII doesn't work, make a issue and I'll add it in.  
