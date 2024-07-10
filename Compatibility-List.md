@@ -3,7 +3,6 @@ With so many Linux distributions and custom setups, it's impossible for me to kn
 
 [Report a Missing Detection (Please test first, don't rely just on this list)](https://github.com/LivacoNew/CrabFetch/issues/new?assignees=&labels=detection&projects=&template=detection-issue.md&title=)
 
-## Currently Compatible & Tested
 ### Distro ASCII's
 - Arch Linux
 - Debian
