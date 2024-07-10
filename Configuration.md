@@ -1,8 +1,4 @@
-**THIS PAGE NEEDS REWRITTEN, BARE WITH ME**
-
-One of CrabFetch's goals is to be as configurable as possible, and such this page will explain to you how to do such thing.
-
-## Generating the Config File 
+# Generating the Config File 
 CrabFetch will generate a default config file if you run `crabfetch -g`  
 This will place a config file in one of two places;
 - `$XDG_CONFIG_HOME/CrabFetch/config.toml`
@@ -10,13 +6,15 @@ This will place a config file in one of two places;
 
 If you want to figure it out for yourself, you can also just manually make the files if you choose so.
 
-## Basic Configuration
-The config file is written in TOML. The top "modules" array defines what modules to display in what order.
-You can type any of the accepted modules in the comment above it. You can also use;
-- `underline:{length}` to make a "underline" of dashes e.g `underline:10`
-- `segment:{name}` to make a segment, well moreso kind of a "header".
+# Configuration Basics
+The config file is written in TOML. It's recommended you use some form of code editor just to make life easier, but any regular ol' text editor will do the trick as well.
 
-Below that you can also define the "seperator", which separates the modules name from it's value, as well as some more default formatting options.
+## Base Configuration
+The top "modules" array defines what modules to display in what order. You can either refer to the comment above that array to see what you can add, or refer to a module's specific wiki page in order to see how to use it.
+
+Underneath that you'll find several "global" configuration options, that let you control how CrabFetch displays and formats certain things e.g separator characters and inline modules. For the most part the config file will keep you right with comments (those lines that start with #).
+
+TO BE CONTINUED REWRITING FROM HERE
 
 ## ASCII Configuration
 By default the ASCII will get set automatically depending on your distro and if the ASCII is included in CrabFetch. If your distro's ASCII doesn't work, make a issue and I'll add it in.  
