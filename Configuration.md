@@ -18,23 +18,23 @@ Underneath that you'll find several "global" configuration options, that let you
 ### Using Colors
 Colors in regular texts like separators or module formats (talked about later) can be used by using a placeholders like `{color-green}`, replacing it with your color of choice.
 You can select from the following colors;
-- Black
-- Red
-- Green
-- Yellow
-- Blue
-- Magenta
-- Cyan
-- White
-- BrightBlack
-- BrightRed
-- BrightGreen
-- BrightYellow
-- BrightBlue
-- BrightMagenta
-- BrightCyan
-- BrightWhite
-- Clear
+- Black `{color-black}`
+- Red `{color-red}`
+- Green `{color-green}`
+- Yellow `{color-yellow}`
+- Blue `{color-blue}`
+- Magenta `{color-magenta}`
+- Cyan `{color-cyan}`
+- White `{color-white}` 
+- BrightBlack `{color-brightblack}`
+- BrightRed `{color-brightred}`
+- BrightGreen `{color-brightgreen}`
+- BrightYellow `{color-brightyellow}`
+- BrightBlue `{color-brightblue}`
+- BrightMagenta `{color-brightmagenta}`
+- BrightCyan `{color-brightcyan}`
+- BrightWhite `{color-brightwhite}` 
+- Clear `{color-clear}`
 
 ### ASCII Configuration
 By default the ASCII will get set automatically depending on your distro and if the ASCII is included in CrabFetch. If your distro's ASCII doesn't work, make a issue and I'll add it in.  
