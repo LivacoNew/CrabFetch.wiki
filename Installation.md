@@ -1,5 +1,3 @@
-# Installation
-
 Table of contents;
 - [Arch Linux](https://github.com/LivacoNew/CrabFetch/wiki/Installation#arch-linux)
 - [Debian](https://github.com/LivacoNew/CrabFetch/wiki/Installation#debian)
