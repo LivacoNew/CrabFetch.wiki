@@ -18,3 +18,4 @@
 - [Terminal](https://github.com/LivacoNew/CrabFetch/wiki/Terminal-Module)
 - [Shell](https://github.com/LivacoNew/CrabFetch/wiki/Shell-Module)
 - [Editor](https://github.com/LivacoNew/CrabFetch/wiki/Editor-Module)
+- [Uptime](https://github.com/LivacoNew/CrabFetch/wiki/Uptime-Module)
