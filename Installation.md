@@ -1,5 +1,12 @@
 # Installation
 
+Table of contents;
+- [Arch Linux](https://github.com/LivacoNew/CrabFetch/wiki/Installation#arch-linux)
+- [Debian](https://github.com/LivacoNew/CrabFetch/wiki/Installation#debian)
+- [(Manual) Release Binaries](https://github.com/LivacoNew/CrabFetch/wiki/Installation#release-binaries)
+- [(Manual) From Source](https://github.com/LivacoNew/CrabFetch/wiki/Installation#building-from-source)
+
+
 ## Arch Linux
 I maintain two AUR packages for CrabFetch;
 - https://aur.archlinux.org/packages/crab-fetch
@@ -20,7 +27,7 @@ This will automatically build and install the latest stable version of CrabFetch
 sudo apt install ./crabfetch.deb
 ```
 
-## Release Binaries
+## (Manual) Release Binaries
 > [!WARNING]
 > If you are using release binaries, ensure you have the required [dependencies](https://github.com/LivacoNew/CrabFetch/wiki/Dependencies)
 >
@@ -35,7 +42,7 @@ To uninstall, simply re-delete the binary from the directory;
 rm /usr/local/bin/crabfetch
 ```
 
-## Building from Source.
+## (Manual) Building from Source.
 > [!WARNING]
 > If you are building from source, ensure you have the required [dependencies](https://github.com/LivacoNew/CrabFetch/wiki/Dependencies)
 >
