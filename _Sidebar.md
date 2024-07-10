@@ -1,4 +1,5 @@
 - [Installation](https://github.com/LivacoNew/CrabFetch/wiki/Installation)  
+- [Dependencies](https://github.com/LivacoNew/CrabFetch/wiki/Dependencies)
 - [Compatibility List](https://github.com/LivacoNew/CrabFetch/wiki/Compatibility-List)  
 - [Configuration](https://github.com/LivacoNew/CrabFetch/wiki/Configuration)
 
