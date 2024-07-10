@@ -1,4 +1,4 @@
-Table of contents;
+**Table of Contents**
 - [Arch Linux](https://github.com/LivacoNew/CrabFetch/wiki/Installation#arch-linux)
 - [Debian](https://github.com/LivacoNew/CrabFetch/wiki/Installation#debian)
 - [(Manual) Release Binaries](https://github.com/LivacoNew/CrabFetch/wiki/Installation#manual-release-binaries)
