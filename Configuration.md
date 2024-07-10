@@ -15,13 +15,28 @@ The top "modules" array defines what modules to display in what order. You can e
 
 Underneath that you'll find several "global" configuration options, that let you control how CrabFetch displays and formats certain things e.g separator characters and inline modules. For the most part the config file will keep you right with comments (those lines that start with `#`).
 
-TO BE CONTINUED REWRITING FROM HERE
+### Using Colors
+Colors in regular texts like separators or module formats (talked about later) can be used by using a placeholders like `{color-green}`, replacing it with your color of choice.
+You can select from the following colors;
+- Black
+- Red
+- Green
+- Yellow
+- Blue
+- Blue
+- Blue
+- Blue
 
-## ASCII Configuration
+### ASCII Configuration
 By default the ASCII will get set automatically depending on your distro and if the ASCII is included in CrabFetch. If your distro's ASCII doesn't work, make a issue and I'll add it in.  
 If you want to set your ASCII to something else, you can make the file `.config/CrabFetch/ascii` and place your own ASCII art in there. This will override the ASCII and drop in [whatever you place in](https://i.imgur.com/jmtzSef.png).  
   
 You can also make the ASCII use [bands of color in the colors array](https://i.imgur.com/yFTF256.png).
+
+### Percentage Color Configuration
+You can modify the "percentage_color_thresholds" array to set colors for percent values in output.
+Each entry should be a string with the format "{percentage}:{color}".
+
 
 ## Module Configuration
 All modules require two variables; title and format.
