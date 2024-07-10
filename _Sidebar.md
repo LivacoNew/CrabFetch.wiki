@@ -20,3 +20,4 @@
 - [Editor](https://github.com/LivacoNew/CrabFetch/wiki/Editor-Module)
 - [Uptime](https://github.com/LivacoNew/CrabFetch/wiki/Uptime-Module)
 - [Music](https://github.com/LivacoNew/CrabFetch/wiki/Music-Module)
+- [Init System](https://github.com/LivacoNew/CrabFetch/wiki/Init-System-Module)
