@@ -1,4 +1,7 @@
-Currently, support for different softwares on CrabFetch is limited from me not having the time to go out and implement everything required. I've tried to implement all the most common ones but ultimately I will miss some.
+**This is not a final list and never will be!** This is simply everything I've tested myself and knows works, **if your use case doesn't work, please make a issue and let me know so I can add it!**  
+With so many Linux distributions and custom setups, it's impossible for me to know everything I need to add and do. This is a list of everything I've tested that is confirmed working.
+
+[Report a Missing Detection (Please test first, don't rely just on this list)](https://github.com/LivacoNew/CrabFetch/issues/new?assignees=&labels=detection&projects=&template=detection-issue.md&title=)
 
 ## Currently Compatible & Tested
 ### Distro ASCII's
@@ -6,11 +9,11 @@ Currently, support for different softwares on CrabFetch is limited from me not h
 - Debian
 - Ubuntu
 - Fedora
+- Void Linux
 
 ### Package Managers
 - Pacman (Arch Linux)
 - DPKG (Debian)
-- RPM (Fedora)
+- RPM (Red Hat)
+- XBPS (Void Linux)
 - Flatpak
-
-If CrabFetch doesn't support what you use, **make a issue** and I'll go about it!
