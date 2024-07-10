@@ -1,45 +1,30 @@
-How to install CrabFetch. 
+# Installation
 
-## Dependencies
-### Operating System
-**CrabFetch only works in Linux.** Any other operating system is not supported for the time being.  
-This is simply due to how CrabFetch gets information, it relies heavily on Linux's architecture.
-
-### Mount Module
-If you wish to use the `mounts` module, you will require the `df` command. Typically, this is already included as a part of GNU's core utilities.  
-To check it's installed, simply open a terminal and run it. Anything that isn't a "command not found" means it's installed.
-
-### GPU Module 
-There are two ways to get GPU info. For each you'll require either;
-- `glxinfo` for the "glxinfo" method.
-- `pciutils` for the "pcisysfile" method.
-
-#### glxinfo
-glxinfo is typically included as a part of the `mesa-utils` package. Check with your own distro.
-To verify if it's installed, just like df run it in your terminal and as long as it doesn't give a "command not found" your fine.
-#### pciutils 
-pciutils itself isn't *technically* needed, it's simply to get the `pci.ids` file it includes.
-Simply check if the `pciutils` package is installed. Once again check with your own distro as it may call the package something else.
-
-
-## Installation
-
-### Arch Linux
+## Arch Linux
 I maintain two AUR packages for CrabFetch;
 - https://aur.archlinux.org/packages/crab-fetch
 - https://aur.archlinux.org/packages/crab-fetch-git
 
-For a quick stable installation, run the following;
+If you don't have an AUR helper and just want a quick install, run the following;
 ```sh
 sudo pacman -S base-devel
 git clone https://aur.archlinux.org/crab-fetch.git
 cd crab-fetch
 makepkg -si
 ```
-This will automatically build and install the stable version of CrabFetch.
+This will automatically build and install the latest stable version of CrabFetch.
 
-### Release Binaries
-The simplest way is to go to the [latest release](https://github.com/LivacoNew/CrabFetch/releases/latest) and download the file for your CPU's architecture.
+## Debian
+.deb packages are distributed in releases. Go to the [latest release](https://github.com/LivacoNew/CrabFetch/releases/latest) and download the .deb file from it, and either install it via your desktop environment's GUI (e.g Discover) or open a terminal and run;
+```sh
+sudo apt install ./crabfetch.deb
+```
+
+## Release Binaries
+> [!WARNING]
+> If you are using release binaries, ensure you have the required [dependencies](https://github.com/LivacoNew/CrabFetch/wiki/Dependencies)
+>
+If none of the above apply to you and your distro is not already packaging CrabFetch by itself, go to the [latest release](https://github.com/LivacoNew/CrabFetch/releases/latest) and download the binary.
 From there, simply move it into something like `/usr/local/bin`.
 ```sh
 cp crabfetch-x86-64 /usr/local/bin/crabfetch
@@ -50,21 +35,32 @@ To uninstall, simply re-delete the binary from the directory;
 rm /usr/local/bin/crabfetch
 ```
 
-### Building from Source.
+## Building from Source.
+> [!WARNING]
+> If you are building from source, ensure you have the required [dependencies](https://github.com/LivacoNew/CrabFetch/wiki/Dependencies)
+>
 Only recommended if your either a security nerd or are a developer and want to change things around.  
-Either way clone the repo, build it with cargo and either use cargo install to put it into `~/.cargo/bin` or move the release manually into `/usr/local/bin`
+Either way clone the repo, build it with cargo and either use cargo install to put it into `~/.cargo/bin` or move the release manually into `/usr/local/bin`.  
+If you want the `music` module and your compiling on a systemd system, be sure to enable the `music` feature flag!
 ```sh
 # Ensure you've got ~/.cargo/bin in your $PATH for this!!
 git clone git@github.com:LivacoNew/CrabFetch.git
 cd CrabFetch
+
 cargo install --path .
+# Or if you want the Music module...
+cargo install --path . -F music
 ```
 _or..._
 ```sh
 # If you want to manually move the binary into /usr/local/bin
 git clone git@github.com:LivacoNew/CrabFetch.git
 cd CrabFetch
-cargo build -rv
+
+cargo build -r
+# Or if you want the Music module...
+cargo build -r -F music
+
 cd ./target/release
 mv ./crabfetch /usr/local/bin/crabfetch
 ```
