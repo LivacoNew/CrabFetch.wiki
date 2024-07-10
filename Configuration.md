@@ -1,8 +1,9 @@
 # Generating the Config File 
 CrabFetch will generate a default config file if you run `crabfetch -g`  
-This will place a config file in one of two places;
+This will place a config file in one of three places;
 - `$XDG_CONFIG_HOME/CrabFetch/config.toml`
 - Or, if $XDG_CONFIG_HOME isn't set `$HOME/.config/CrabFetch/config.toml`
+- Or, if you specify the `--config` argument it will place it in the specified path.
 
 If you want to figure it out for yourself, you can also just manually make the files if you choose so.
 
@@ -12,7 +13,7 @@ The config file is written in TOML. It's recommended you use some form of code e
 ## Base Configuration
 The top "modules" array defines what modules to display in what order. You can either refer to the comment above that array to see what you can add, or refer to a module's specific wiki page in order to see how to use it.
 
-Underneath that you'll find several "global" configuration options, that let you control how CrabFetch displays and formats certain things e.g separator characters and inline modules. For the most part the config file will keep you right with comments (those lines that start with #).
+Underneath that you'll find several "global" configuration options, that let you control how CrabFetch displays and formats certain things e.g separator characters and inline modules. For the most part the config file will keep you right with comments (those lines that start with `#`).
 
 TO BE CONTINUED REWRITING FROM HERE
 
