@@ -3,8 +3,8 @@
 Table of contents;
 - [Arch Linux](https://github.com/LivacoNew/CrabFetch/wiki/Installation#arch-linux)
 - [Debian](https://github.com/LivacoNew/CrabFetch/wiki/Installation#debian)
-- [(Manual) Release Binaries](https://github.com/LivacoNew/CrabFetch/wiki/Installation#release-binaries)
-- [(Manual) From Source](https://github.com/LivacoNew/CrabFetch/wiki/Installation#building-from-source)
+- [(Manual) Release Binaries](https://github.com/LivacoNew/CrabFetch/wiki/Installation#manual-release-binaries)
+- [(Manual) From Source](https://github.com/LivacoNew/CrabFetch/wiki/Installation#manual-building-from-source)
 
 
 ## Arch Linux
