@@ -16,3 +16,4 @@
 - [OS](https://github.com/LivacoNew/CrabFetch/wiki/OS-Module)
 - [Packages](https://github.com/LivacoNew/CrabFetch/wiki/Packages-Module)
 - [Terminal](https://github.com/LivacoNew/CrabFetch/wiki/Terminal-Module)
+- [Shell](https://github.com/LivacoNew/CrabFetch/wiki/Shell-Module)
