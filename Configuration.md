@@ -40,11 +40,18 @@ You can select from the following colors;
 By default the ASCII will get set automatically depending on your distro and if the ASCII is included in CrabFetch. If your distro's ASCII doesn't work, make a issue and I'll add it in.  
 If you want to set your ASCII to something else, you can make the file `.config/CrabFetch/ascii` and place your own ASCII art in there. This will override the ASCII and drop in [whatever you place in](https://i.imgur.com/jmtzSef.png).  
   
-You can also make the ASCII use [bands of color in the colors array](https://i.imgur.com/yFTF256.png).
+You can also make the ASCII use [bands of color in the colors array](https://i.imgur.com/yFTF256.png). Unlike other color placeholders, if you wish to use a "bright" color, you must seperate the "bright" and color with a underscore; e.g `bright_blue`
 
 ### Percentage Color Configuration
 You can modify the "percentage_color_thresholds" array to set colors for percent values in output.
-Each entry should be a string with the format "{percentage}:{color}".
+Each entry should be a string with the format "{percentage}:{color}". For example, the default config;
+```toml
+percentage_color_thresholds = [
+    "75:brightgreen",
+    "85:brightyellow",
+    "90:brightred"
+]
+```
 
 
 ## Module Configuration
