@@ -371,3 +371,10 @@ echo NeoFetch:
 ![image](https://github.com/user-attachments/assets/26e0c918-4499-4cda-9246-d85afb8f22d7)
 
 </details>
+
+<details>
+<summary>Fedora Linux (Live Boot)</summary>
+
+![image](https://github.com/user-attachments/assets/d97ebe04-9ba0-4f96-946d-adefde49dd18)
+
+</details>
