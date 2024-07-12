@@ -300,7 +300,7 @@ stdout="off"
 </details>
 
 
-## Methodology Results
+## Methodology & Scripts
 All benchmarks we're done using the "hyperfine" tool, version 1.18.0
 
 All benchmarks were done on the same system running the following specs;
@@ -316,9 +316,58 @@ To transfer exact binaries and config files between systems, everything was put 
 <details>
 <summary>create-configs.sh</summary>
 
+```sh
+#/bin/sh
+ROOT_DIR=$(dirname `realpath $0`)
+
+mkdir ~/.config/CrabFetch
+mkdir ~/.config/fastfetch
+mkdir ~/.config/neofetch
+
+cp c-crabfetch ~/.config/CrabFetch/config.toml
+cp c-fastfetch ~/.config/fastfetch/config.jsonc
+cp c-neofetch ~/.config/neofetch/config.conf
+```
+
+</details>
+
+<details>
+<summary>verify.sh</summary>
+
+```sh
+#!/bin/sh
+
+chmod +x ./crabfetch
+chmod +x ./fastfetch
+chmod +x ./neofetch
+
+echo CrabFetch:
+./crabfetch
+echo FastFetch:
+./fastfetch
+echo NeoFetch:
+./neofetch
+```
+
 </details>
 
 
+<details>
+<summary>bench.sh</summary>
 
-### Arch Linux 
+```sh
+#!/bin/sh
+./hyperfine "./crabfetch" "./fastfetch" "./neofetch" -N --warmup 50
+```
 
+</details>
+
+
+## Results
+
+<details>
+<summary>Arch Linux</summary>
+
+![image](https://github.com/user-attachments/assets/26e0c918-4499-4cda-9246-d85afb8f22d7)
+
+</details>
