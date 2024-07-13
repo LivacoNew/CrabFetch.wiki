@@ -1,19 +1,27 @@
-# Generating the Config File 
+## Generating the Config File 
 CrabFetch will generate a default config file if you run `crabfetch -g`  
 This will place a config file in one of three places;
 - `$XDG_CONFIG_HOME/CrabFetch/config.toml`
 - Or, if $XDG_CONFIG_HOME isn't set `$HOME/.config/CrabFetch/config.toml`
 - Or, if you specify the `--config` argument it will place it in the specified path.
 
-If you want to figure it out for yourself, you can also just manually make the files if you choose so.
+CrabFetch will also use these paths to _search_ for your configs. If it can't find any configuration, it will simply use it's defaults.
 
-# Configuration Basics
-The config file is written in TOML. It's recommended you use some form of code editor just to make life easier, but any regular ol' text editor will do the trick as well.
+## Configuration Basics
+The config file is written in TOML. It's recommended you use some form of code editor just to make life easier, but any regular ol' text editor will do the trick as well.  
+  
+Some key information;
+- Each piece of Information CrabFetch can find and display is referred to as a "module". Each module can also be customized independently.
+- If you need a separate copy of the config file but don't want to re-generate over your old one, you can find it [here](https://github.com/LivacoNew/CrabFetch/blob/master/default-config.toml) (and use button with the download icon on the top right if your new to GitHub).
 
 ## Base Configuration
 The top "modules" array defines what modules to display in what order. You can either refer to the comment above that array to see what you can add, or refer to a module's specific wiki page in order to see how to use it.
 
 Underneath that you'll find several "global" configuration options, that let you control how CrabFetch displays and formats certain things e.g separator characters and inline modules. For the most part the config file will keep you right with comments (those lines that start with `#`).
+
+### Inline Modules
+Inline modules are "modules" that don't have a specified configuration area and instead are configured when you add it into the `modules` array in your `config.toml`.  
+They are done by adding a `:` followed by the option. For example, to add an underline of 10 spaces; `underline:10`
 
 ### Using Colors
 Colors in regular texts like separators or module formats (talked about later) can be used by using a placeholders like `{color-green}`, replacing it with your color of choice.
@@ -36,12 +44,6 @@ You can select from the following colors;
 - BrightWhite `{color-brightwhite}` 
 - Clear `{color-clear}`
 
-### ASCII Configuration
-By default the ASCII will get set automatically depending on your distro and if the ASCII is included in CrabFetch. If your distro's ASCII doesn't work, make a issue and I'll add it in.  
-If you want to set your ASCII to something else, you can make the file `.config/CrabFetch/ascii` and place your own ASCII art in there. This will override the ASCII and drop in [whatever you place in](https://i.imgur.com/jmtzSef.png).  
-  
-You can also make the ASCII use [bands of color in the colors array](https://i.imgur.com/yFTF256.png). Unlike other color placeholders, if you wish to use a "bright" color, you must seperate the "bright" and color with a underscore; e.g `bright_blue`
-
 ### Percentage Color Configuration
 You can modify the "percentage_color_thresholds" array to set colors for percent values in output.
 Each entry should be a string with the format "{percentage}:{color}". For example, the default config;
@@ -53,13 +55,29 @@ percentage_color_thresholds = [
 ]
 ```
 
+## ASCII Configuration
+By default the ASCII will get set automatically depending on your distro and if the ASCII is included in CrabFetch. If your distro's ASCII doesn't work, make a issue and I'll add it in.  
+If you want to set your ASCII to something else, you can make the file `.config/CrabFetch/ascii` and place your own ASCII art in there. This will override the ASCII and drop in [whatever you place in](https://i.imgur.com/jmtzSef.png).  
+  
+You can also make the ASCII use [bands of color in the colors array](https://i.imgur.com/yFTF256.png). Unlike other color placeholders, if you wish to use a "bright" color, you must seperate the "bright" and color with a underscore; e.g `bright_blue`
 
-## Module Configuration
-All modules require two variables; title and format.
-- `title` dictates the title of the module. If empty, the title and separator will be left out.
-- `format` is the output of the module. Placeholders for this are typically placed in the above comment in the config.
 
-If `format` is missing, it means it's just a single placeholder being placed into the format. You can still override this if you wish.  
+## Configuring Modules
+Each module has it's own configuration area underneath these previous options. You'll see them marked in square brackets (a TOML table), e.g;
+```toml
+[cpu]
+title = "CPU"
+format = "{name} {arch} ({core_count}c {thread_count}t) @ {max_clock_ghz} GHz"
+```
+
+As for actually configuring them; each module has a "title", "separator" and a "format" used to display it.
+
+![image](https://github.com/user-attachments/assets/b4d0314b-dc8c-4fe8-a113-63eded75ab8c)
+
+"title" and "format" are unique to the module, meanwhile "separator" will use the default separator you specify at the global options at the top *unless* you choose to override it for that module (more on this in a sec).  
+The title/format can also have their own "placeholders", texts that get replaced with values. 
+
+If your looking at a module's default config and see that "format" is missing, it means it's a really simple module that just has a single placeholder being displayed. You can still override it if you wish.  
 You can also place color placeholders in `format`, e.g the default hostname format;
 ```toml
 format = "{color-brightmagenta}{username}{color-white}@{color-brightmagenta}{hostname}"
@@ -67,27 +85,4 @@ format = "{color-brightmagenta}{username}{color-white}@{color-brightmagenta}{hos
 
 Some modules may have their own required variables too. If this is the case they will be present and explained in the config comments.
 
-You can also override some generic arguments per module, including;
-- `title_color`, `title_bold` and `title_italic`
-- `seperator`
-- `decimal_places` (sometimes)
-
-These will only be used for that one module and no more. Simply place them in with the rest of the module's section.
-
-
-
-
-
-
-
-Each module may have one of these two ways to configure it;
-
-## Inline Options
-Inline options are added when your adding it into the `modules` array in your `config.toml`.  
-They are done by adding a `:` followed by the option. For example, to add a underline of 10 spaces; `underline:10`
-
-## Configuration
-This is done in a separate designated area in the config file. For example, the `gpu` module's looks like this;
-![image](https://github.com/LivacoNew/CrabFetch/assets/51921257/52df9691-cc13-4f7d-b5ea-f0ae32361f03)
-  
-The required options are added in by default, however you may find additional optional fields in that module's page. You can simply add the field back in and set it.
+I also pointed out you can override the separator, but you can also override most other global options granted they're relevant to that module. If you want a full list of settings for each module, check that module's wiki page.
