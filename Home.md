@@ -1,3 +1,4 @@
-Welcome to the CrabFetch wiki!
-
-This wiki is currently undergoing a rewrite, so bare with us please. :)
+## Quick-Access
+- [Installation](https://github.com/LivacoNew/CrabFetch/wiki/Installation)  
+- [Dependencies](https://github.com/LivacoNew/CrabFetch/wiki/Dependencies) 
+- [Configuration](https://github.com/LivacoNew/CrabFetch/wiki/Configuration)
