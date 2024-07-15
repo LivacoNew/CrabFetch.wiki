@@ -27,7 +27,7 @@ sudo apt install ./crabfetch.deb
 
 ## (Manual) Release Binaries
 > [!WARNING]
-> If you are using release binaries, ensure you have the required [dependencies](https://github.com/LivacoNew/CrabFetch/wiki/Dependencies)
+> If you are using release binaries, ensure you have the required [dependencies](https://github.com/LivacoNew/CrabFetch/wiki/Dependencies) as you won't have your manager install them for you.
 >
 If none of the above apply to you and your distro is not already packaging CrabFetch by itself, go to the [latest release](https://github.com/LivacoNew/CrabFetch/releases/latest) and download the binary.
 From there, simply move it into something like `/usr/local/bin`.
@@ -42,7 +42,7 @@ rm /usr/local/bin/crabfetch
 
 ## (Manual) Building from Source.
 > [!WARNING]
-> If you are building from source, ensure you have the required [dependencies](https://github.com/LivacoNew/CrabFetch/wiki/Dependencies)
+> If you are building from source, ensure you have the required [dependencies](https://github.com/LivacoNew/CrabFetch/wiki/Dependencies) as you won't have your manager install them for you.
 >
 Only recommended if your either a security nerd or are a developer and want to change things around.  
 Check the [Building from Source](https://github.com/LivacoNew/CrabFetch/wiki/Building-from-Source) page.
