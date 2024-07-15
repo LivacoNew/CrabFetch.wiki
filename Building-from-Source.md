@@ -12,7 +12,6 @@
 
 ## Building
 ```sh
-# Ensure you've got ~/.cargo/bin in your $PATH for this!!
 git clone git@github.com:LivacoNew/CrabFetch.git
 cd CrabFetch
 
