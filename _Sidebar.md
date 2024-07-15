@@ -3,6 +3,7 @@
 - [Compatibility List](https://github.com/LivacoNew/CrabFetch/wiki/Compatibility-List)  
 - [Configuration](https://github.com/LivacoNew/CrabFetch/wiki/Configuration)
 - [Benchmarks](https://github.com/LivacoNew/CrabFetch/wiki/Benchmarks)
+- [Building from Source](https://github.com/LivacoNew/CrabFetch/wiki/Building-from-Source)
 
 ## Modules
 - [Space](https://github.com/LivacoNew/CrabFetch/wiki/Space-Module) 
