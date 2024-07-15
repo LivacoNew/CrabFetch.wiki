@@ -45,27 +45,4 @@ rm /usr/local/bin/crabfetch
 > If you are building from source, ensure you have the required [dependencies](https://github.com/LivacoNew/CrabFetch/wiki/Dependencies)
 >
 Only recommended if your either a security nerd or are a developer and want to change things around.  
-Either way clone the repo, build it with cargo and either use cargo install to put it into `~/.cargo/bin` or move the release manually into `/usr/local/bin`.  
-If you want the `music` module and your compiling on a systemd system, be sure to enable the `music` feature flag!
-```sh
-# Ensure you've got ~/.cargo/bin in your $PATH for this!!
-git clone git@github.com:LivacoNew/CrabFetch.git
-cd CrabFetch
-
-cargo install --path .
-# Or if you want the Music module...
-cargo install --path . -F music
-```
-_or..._
-```sh
-# If you want to manually move the binary into /usr/local/bin
-git clone git@github.com:LivacoNew/CrabFetch.git
-cd CrabFetch
-
-cargo build -r
-# Or if you want the Music module...
-cargo build -r -F music
-
-cd ./target/release
-mv ./crabfetch /usr/local/bin/crabfetch
-```
+Check the [Building from Source](https://github.com/LivacoNew/CrabFetch/wiki/Building-from-Source) page.
