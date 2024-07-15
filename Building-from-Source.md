@@ -9,6 +9,7 @@
 | ---------------- | ---------------------------------------------------------------------------------------- |
 | `music`          | Adds the `music` module. Depends on `systemd` specifically `dbus` being installed.       |
 | `android`        | Enables better detection for Android phones, at the cost of pulling in new dependencies. |
+| `rpm_packages`   | Enables detection of RPM packages, adding a dynamic link to `libsqlite3`                 |
 
 ## Building
 ```sh
