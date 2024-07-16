@@ -6,7 +6,7 @@ Insert into the `modules` array.
 ### Configuration
 - `title` -> (String) The module title. 
 - `format` -> (String) The format used to display the module. Contains a singular `{percentage}` placeholder.
-- `path` -> (Optional/String) The battery to find, relative to `/sys/class/power_supply/{}` - Will default to `BAT0` if not specified.
+- `path` -> (Optional/String) The battery to find, relative to `/sys/class/power_supply/` - Will default to `BAT0` if not specified.
 - `seperator` -> (Optional/Char) Override the separator to be used.
 - `progress_left_border` -> (Optional/Char) The left border character of the progress bar.
 - `progress_right_border` -> (Optional/Char) The right border character of the progress bar.
