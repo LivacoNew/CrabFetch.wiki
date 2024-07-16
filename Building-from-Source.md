@@ -2,7 +2,7 @@
 - Rust/Cargo ([Arch Package](https://archlinux.org/packages/?name=rust))
 - `pkg-config` ([Arch Package](https://archlinux.org/packages/core/x86_64/pkgconf/))
 - `gcc` ([Arch Package](https://archlinux.org/packages/core/x86_64/gcc/))
-- `dbus` (`music` Feature Flag Only) 
+- All other [runtime dependencies](https://github.com/LivacoNew/CrabFetch/wiki/Dependencies), including the dependencies for the feature flags you want to enable.
 
 ## Feature Flags
 | **Feature Flag** | Description                                                                              |
