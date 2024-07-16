@@ -9,10 +9,17 @@ With so many Linux distributions and custom setups, it's impossible for me to kn
 - Ubuntu
 - Fedora
 - Void Linux
+- EndeavourOS
+- Linux Mint
+- ElementaryOS
+- ZorinOS
+- Manjaro
+- Pop!_OS
+- Android (Termux)
 
 ### Package Managers
-- Pacman (Arch Linux)
-- DPKG (Debian)
+- Pacman (Arch Linux, EndeavourOS, Manjaro)
+- DPKG (Debian, Ubuntu, Linux Mint, ElementaryOS, ZorinOS, Pop!_OS, Termux)
 - RPM (Red Hat)
 - XBPS (Void Linux)
 - Flatpak
