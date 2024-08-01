@@ -59,7 +59,7 @@ percentage_color_thresholds = [
 By default the ASCII will get set automatically depending on your distro and if the ASCII is included in CrabFetch. If your distro's ASCII doesn't work, make a issue and I'll add it in.  
 If you want to set your ASCII to something else, you can make the file `.config/CrabFetch/ascii` and place your own ASCII art in there. This will override the ASCII and drop in [whatever you place in](https://i.imgur.com/jmtzSef.png).  
   
-You can also make the ASCII use [bands of color in the colors array](https://i.imgur.com/yFTF256.png). Unlike other color placeholders, if you wish to use a "bright" color, you must seperate the "bright" and color with a underscore; e.g `bright_blue`
+You can also make the ASCII use [bands of color in the colors array](https://i.imgur.com/yFTF256.png). Unlike other color placeholders, if you wish to use a "bright" color, you must separate the "bright" and color with a underscore; e.g `bright_blue`
 
 
 ## Configuring Modules
