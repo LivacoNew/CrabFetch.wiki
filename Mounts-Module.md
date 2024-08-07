@@ -10,7 +10,7 @@ Insert into the `modules` array.
 - `title_color` -> (Optional/String) Override the title color to be used.
 - `title_bold` -> (Optional/Bool) Make the title bold.
 - `title_italic` -> (Optional/Bool) Make the title italic.
-- `seperator` -> (Optional/Char) Override the separator to be used.
+- `separator` -> (Optional/Char) Override the separator to be used.
 - `progress_left_border` -> (Optional/Char) The left border character of the progress bar.
 - `progress_right_border` -> (Optional/Char) The right border character of the progress bar.
 - `progress_progress` -> (Optional/Char) The character used to fill in the progress bar.
