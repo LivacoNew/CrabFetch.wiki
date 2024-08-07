@@ -9,13 +9,14 @@ Insert into the `modules` array.
 - `title_color` -> (Optional/String) Override the title color to be used.
 - `title_bold` -> (Optional/Bool) Make the title bold.
 - `title_italic` -> (Optional/Bool) Make the title italic.
-- `seperator` -> (Optional/Char) Override the separator to be used.
+- `separator` -> (Optional/Char) Override the separator to be used.
 - `decimal_places` -> (Optional/Number) Override the decimal places to be displayed.
 
 ##### `format` placeholders;
 - `{name}` -> The name of the CPU.
 - `{core_count}` -> The number of cores.
 - `{thread_count}` -> The number of threads.
+- `{arch}` -> The architecture of the CPU, e.g x86_64
 - `{current_clock_mhz}` -> The current clock speed, in MHz.
 - `{current_clock_ghz}` -> The current clock speed, in GHz.
 - `{max_clock_mhz}` -> The maximum clock speed, in MHz.
