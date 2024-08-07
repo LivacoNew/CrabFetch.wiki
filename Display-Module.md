@@ -6,10 +6,11 @@ Insert into the `modules` array.
 ### Configuration
 - `title` -> (String) The module title for each monitor. Check below to see available placeholders.
 - `format` -> (String) The format used for each monitor. Check below to see available placeholders.
+- `scale_size` -> (Bool) Whether to scale the resolution according to your monitor's set scale or not. Disable this if you use fractional scaling.
 - `title_color` -> (Optional/String) Override the title color to be used.
 - `title_bold` -> (Optional/Bool) Make the title bold.
 - `title_italic` -> (Optional/Bool) Make the title italic.
-- `seperator` -> (Optional/Char) Override the separator to be used.
+- `separator` -> (Optional/Char) Override the separator to be used.
 
 ##### `title` placeholders;
 - `{make}` -> The 3 character ID of the manufacturer of the display.
@@ -30,6 +31,7 @@ Insert into the `modules` array.
 [displays]
 title = "Display ({make} {model})"
 format = "{width}x{height} @ {refresh_rate}Hz ({name})"
+scale_size = false
 ```
 
 
@@ -42,4 +44,5 @@ modules = [
 [displays]
 title = "{name} ({make} {model})"
 format = "{width}x{height} @ {refresh_rate}Hz"
+scale_size = false
 ```
