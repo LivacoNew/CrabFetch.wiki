@@ -11,7 +11,7 @@ Insert into the `modules` array.
 - `title_color` -> (Optional/String) Override the title color to be used.
 - `title_bold` -> (Optional/Bool) Make the title bold.
 - `title_italic` -> (Optional/Bool) Make the title italic.
-- `seperator` -> (Optional/Char) Override the separator to be used.
+- `separator` -> (Optional/Char) Override the separator to be used.
 - `use_ibis` -> (Optional/Bool) Override whether to display in 'ibibytes instead of 'gabytes.
 
 
