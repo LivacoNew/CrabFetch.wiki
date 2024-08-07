@@ -36,9 +36,50 @@ Insert into the `modules` array.
 ##### Default Configuration
 ```
 [mounts]
-title = "Disk {mount}"
+title = "Disk ({mount})"
 format = "{space_used} used of {space_total} ({percent})"
-ignore = ["/boot", "/snap"]
+ignore = [
+    # Filesystems
+    "tmpfs", 
+    "fuse", 
+    "binfmt", 
+    "configfs", 
+    "debugfs", 
+    "mqueue", 
+    "tracefs", 
+    "hugetlbfs", 
+    "bpf", 
+    "pstore", 
+    "cgroup", 
+    "dev", 
+    "securityfs", 
+    "autofs", 
+    "efivar", 
+    "sys", 
+    "proc", 
+    "swap", 
+    "ramfs", 
+
+    # Mounts
+    "/boot/",     # Boot partition 
+    "/snap/",     # Snap
+    # Android-Specific Ignored Mounts
+    # I have no idea what these do, they just seem to be irrelevant to my termux environment
+    "/sys/",
+    "/apex/",
+    "/dev/",
+    "/cache",
+    "/data",
+    "/product",
+    "/prism",
+    "/omr",
+    "/odm",
+    "/efs",
+    "/optics",
+    "/vendor",
+    "/metadata",
+    "/system"
+]
 ```
 
 
