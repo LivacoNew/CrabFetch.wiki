@@ -9,7 +9,7 @@ Insert into the `modules` array.
 - `title_color` -> (Optional/String) Override the title color to be used.
 - `title_bold` -> (Optional/Bool) Make the title bold.
 - `title_italic` -> (Optional/Bool) Make the title italic.
-- `seperator` -> (Optional/Char) Override the separator to be used.
+- `separator` -> (Optional/Char) Override the separator to be used.
 
 ##### `format` placeholders;
 The placeholders are simply strftime placeholders. If your not familiar with them, you can find a table [here](https://docs.rs/chrono/latest/chrono/format/strftime/index.html#specifiers).
