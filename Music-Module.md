@@ -1,6 +1,6 @@
 > [!WARNING]
 > This module must be built with the `music` feature enabled in cargo (already done in all pre-compiled releases).  
-> As well as this, you must have `dbus` installed on your system which requires the systemd init system. You can check this using the "init system" CrabFetch module.  
+> As well as this, you must have `dbus` installed on your system which requires the systemd init system. You can check this using the "initsys" CrabFetch module.  
 >
 > If your not sure of any of this, just try to use the module anyway as it's highly likely your running these two, as alternatives are typically on power user distros.
 >
@@ -18,7 +18,7 @@ Insert into the `modules` array.
 - `title_color` -> (Optional/String) Override the title color to be used.
 - `title_bold` -> (Optional/Bool) Make the title bold.
 - `title_italic` -> (Optional/Bool) Make the title italic.
-- `seperator` -> (Optional/Char) Override the separator to be used.
+- `separator` -> (Optional/Char) Override the separator to be used.
 
 ##### `format` placeholders;
 - `{track}` -> The currently playing track.
