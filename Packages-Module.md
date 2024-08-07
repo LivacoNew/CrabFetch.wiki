@@ -6,10 +6,11 @@ Insert into the `modules` array.
 ### Configuration
 - `title` -> (String) The module title. 
 - `format` -> (String) The format per package manager. Check below to see available placeholders.
+- `ignore` -> (String Array) A list of package managers to ignore.
 - `title_color` -> (Optional/String) Override the title color to be used.
 - `title_bold` -> (Optional/Bool) Make the title bold.
 - `title_italic` -> (Optional/Bool) Make the title italic.
-- `seperator` -> (Optional/Char) Override the separator to be used.
+- `separator` -> (Optional/Char) Override the separator to be used.
 
 ##### `format` placeholders;
 - `{manager}` -> The name of the package manager.
@@ -21,6 +22,7 @@ Insert into the `modules` array.
 [packages]
 title = "Packages"
 format = "{count} ({manager})"
+ignore = []
 ```
 
 
@@ -33,4 +35,5 @@ modules = [
 [packages]
 title = "Packages"
 format = "{count} ({manager})"
+ignore = ["flatpak"]
 ```
