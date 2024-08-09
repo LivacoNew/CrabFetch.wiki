@@ -1,4 +1,4 @@
-The `battery` module displays your current battery percentage, if present. 
+The `battery` module displays your current batteries and their percentages. It creates a new line per battery.
 
 ### Using
 Insert into the `modules` array.
