@@ -22,7 +22,7 @@
 - [Shell](https://github.com/LivacoNew/CrabFetch/wiki/Shell-Module)
 - [Editor](https://github.com/LivacoNew/CrabFetch/wiki/Editor-Module)
 - [Uptime](https://github.com/LivacoNew/CrabFetch/wiki/Uptime-Module)
-- [Music](https://github.com/LivacoNew/CrabFetch/wiki/Music-Module)
+- [Player](https://github.com/LivacoNew/CrabFetch/wiki/Player-Module)
 - [Init System](https://github.com/LivacoNew/CrabFetch/wiki/Init-System-Module)
 - [Processes](https://github.com/LivacoNew/CrabFetch/wiki/Processes-Module)
 - [Date & Time](https://github.com/LivacoNew/CrabFetch/wiki/Date-&-Time-Module)
