@@ -1,4 +1,5 @@
 The `localip` module displays your *local* IP address. 
+
 This is a multi-line module, and will have a new line per network interface it detects an IP for.
 
 ### Using
