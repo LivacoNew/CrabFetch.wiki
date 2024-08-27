@@ -26,4 +26,5 @@
 - [Init System](https://github.com/LivacoNew/CrabFetch/wiki/Init-System-Module)
 - [Processes](https://github.com/LivacoNew/CrabFetch/wiki/Processes-Module)
 - [Date & Time](https://github.com/LivacoNew/CrabFetch/wiki/Date-&-Time-Module)
+- [Local IP](https://github.com/LivacoNew/CrabFetch/wiki/Local-IP-Module)
 - [Battery](https://github.com/LivacoNew/CrabFetch/wiki/Battery-Module)
