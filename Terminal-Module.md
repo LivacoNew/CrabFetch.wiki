@@ -6,7 +6,6 @@ Insert into the `modules` array.
 ### Configuration
 - `title` -> (String) The module title. 
 - `format` -> (Optional/String) The format, check below to see available placeholders.
-- `chase_ssh_pts` -> (Bool) Whether to find the name of the current PTS if SSH is being used.
 - `title_color` -> (Optional/String) Override the title color to be used.
 - `title_bold` -> (Optional/Bool) Make the title bold.
 - `title_italic` -> (Optional/Bool) Make the title italic.
