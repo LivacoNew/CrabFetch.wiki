@@ -8,6 +8,7 @@
 ## Modules
 - [Space](https://github.com/LivacoNew/CrabFetch/wiki/Space-Module) 
 - [Underline](https://github.com/LivacoNew/CrabFetch/wiki/Underline-Module)
+- [Command](https://github.com/LivacoNew/CrabFetch/wiki/Command-Module)
 - [Hostname](https://github.com/LivacoNew/CrabFetch/wiki/Hostname-Module)
 - [CPU](https://github.com/LivacoNew/CrabFetch/wiki/CPU-Module)
 - [GPU](https://github.com/LivacoNew/CrabFetch/wiki/GPU-Module)
