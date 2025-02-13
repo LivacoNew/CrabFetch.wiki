@@ -4,7 +4,7 @@ The `command` module lets you call a command or script as your own user, outputt
 Enable the `allow_commands` option inside the config to allow the module to run.
 
 > [!CAUTION]
-> Enabling the `allow_commands` option will, as a side effect, let anyone with access to CrabFetch run ***ANY ARBITRARY USER COMMAND***. It's not hard to override the configuration's modules to make CrabFetch do what you want if you're an attacker with access to a shell;
+> Enabling the `allow_commands` option will, as a side effect, let anyone with access to CrabFetch run ***ANY ARBITRARY USER COMMAND***. It's not hard to override the configuration's modules to make CrabFetch do what you want if you're an attacker with access to CrabFetch;
 >
 > ![image](https://github.com/user-attachments/assets/1508ec35-3a62-402b-be1d-6a44ecf9d9b1)
 >
