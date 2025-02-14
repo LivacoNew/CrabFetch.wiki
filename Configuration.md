@@ -56,10 +56,16 @@ percentage_color_thresholds = [
 ```
 
 ## ASCII Configuration
-By default the ASCII will get set automatically depending on your distro and if the ASCII is included in CrabFetch. If your distro's ASCII doesn't work, make a issue and I'll add it in.  
-If you want to set your ASCII to something else, you can make the file `.config/CrabFetch/ascii` and place your own ASCII art in there. This will override the ASCII and drop in [whatever you place in](https://i.imgur.com/jmtzSef.png).  
+By default the ASCII will be an art of your distribution's logo, as well as your distributions color. If your distro's ASCII doesn't work, make a issue and I'll add it in.  
+If you want to use your own custom ASCII, you can make a file at `{CrabFetch Config Folder}/ascii` and place your own ASCII art in there. This will override the ASCII and drop in [whatever you place in](https://i.imgur.com/jmtzSef.png).  
   
-You can also make the ASCII use [bands of color in the colors array](https://i.imgur.com/yFTF256.png). Unlike other color placeholders, if you wish to use a "bright" color, you must separate the "bright" and color with a underscore; e.g `bright_blue`
+Configuring the ASCII let's you select the side, margin, as well as how CrabFetch colors it. When coloring it, you have four options / "modes";
+- `raw` which leaves the ASCII alone. This is useful for people who have their own custom ASCII, and have ANSI codes to color it instead.
+- `os` which colors the ASCII in your distributions color.
+- `solid` which colors the ASCII in a solid color, specified in the `solid_color` option.
+- `band` which gives a flag-like coloring, specified in `band_colors` which go from top to bottom.
+
+Unlike other color placeholders, if you wish to use a "bright" color, you must separate the "bright" and color with a underscore; e.g `bright_blue`
 
 
 ## Configuring Modules
