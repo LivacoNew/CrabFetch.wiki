@@ -31,3 +31,4 @@
 - [Local IP](https://github.com/LivacoNew/CrabFetch/wiki/Local-IP-Module)
 - [Battery](https://github.com/LivacoNew/CrabFetch/wiki/Battery-Module)
 - [Theme](https://github.com/LivacoNew/CrabFetch/wiki/Theme-Module)
+- [Icon Theme](https://github.com/LivacoNew/CrabFetch/wiki/Icon-Theme-Module)
