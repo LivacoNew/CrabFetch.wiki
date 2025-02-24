@@ -7,6 +7,9 @@ This will place a config file in one of three places;
 
 CrabFetch will also use these paths to _search_ for your configs. If it can't find any configuration, it will simply use it's defaults.
 
+>[!NOTE]
+> If you want to swap between multiple configuration files, check out [Config Presets](https://github.com/LivacoNew/CrabFetch/wiki/Config-Presets).
+
 ## Configuration Basics
 The config file is written in TOML. It's recommended you use some form of code editor just to make life easier, but any regular ol' text editor will do the trick as well.  
   
