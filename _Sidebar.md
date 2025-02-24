@@ -2,6 +2,7 @@
 - [Dependencies](https://github.com/LivacoNew/CrabFetch/wiki/Dependencies)
 - [Compatibility List](https://github.com/LivacoNew/CrabFetch/wiki/Compatibility-List)  
 - [Configuration](https://github.com/LivacoNew/CrabFetch/wiki/Configuration)
+- [Config Presets](https://github.com/LivacoNew/CrabFetch/wiki/Config-Presets)
 - [Benchmarks](https://github.com/LivacoNew/CrabFetch/wiki/Benchmarks)
 - [Building from Source](https://github.com/LivacoNew/CrabFetch/wiki/Building-from-Source)
 
