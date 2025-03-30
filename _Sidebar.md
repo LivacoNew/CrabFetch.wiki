@@ -17,7 +17,7 @@
 - [Swap](https://github.com/LivacoNew/CrabFetch/wiki/Swap-Module)
 - [Mounts](https://github.com/LivacoNew/CrabFetch/wiki/Mounts-Module)
 - [Host](https://github.com/LivacoNew/CrabFetch/wiki/Host-Module)
-- [Displays](https://github.com/LivacoNew/CrabFetch/wiki/Display-Module)
+- [Displays](https://github.com/LivacoNew/CrabFetch/wiki/Displays-Module)
 - [OS](https://github.com/LivacoNew/CrabFetch/wiki/OS-Module)
 - [Packages](https://github.com/LivacoNew/CrabFetch/wiki/Packages-Module)
 - [Terminal](https://github.com/LivacoNew/CrabFetch/wiki/Terminal-Module)
