@@ -15,6 +15,7 @@ With so many Linux distributions and custom setups, it's impossible for me to kn
 - ZorinOS
 - Manjaro
 - Pop!_OS
+- CachyOS
 - Android (Termux)
 
 ### Package Managers
